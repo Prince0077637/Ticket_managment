@@ -1,0 +1,19 @@
+const ROLES = ["MANAGER", "SUPPORT", "USER"];
+
+const STATUSES = ["OPEN", "IN_PROGRESS", "RESOLVED", "CLOSED"];
+
+const PRIORITIES = ["LOW", "MEDIUM", "HIGH"];
+
+const STATUS_ORDER = {
+  OPEN: 0,
+  IN_PROGRESS: 1,
+  RESOLVED: 2,
+  CLOSED: 3,
+};
+
+module.exports = {
+  ROLES,
+  STATUSES,
+  PRIORITIES,
+  STATUS_ORDER,
+};
